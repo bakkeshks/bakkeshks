@@ -1,20 +1,9 @@
-## 👋 Hey, I'm Bakkesh
+### Hey, I'm Bakkesh
 
-I build & grow software products. Currently working toward a $1M portfolio of apps.
+I build and grow software products. 
 
-#### 🛠 What I Make
-* Web SaaS
-* Chrome extensions
-* Desktop apps
-* Mobile apps
+Right now, I am working toward a $1M portfolio of apps.
 
-#### 💰 Sold
-* **animaltriangle**: Pet blog sold for $5,000.
+Previously, I worked as an influencer marketer at NinjaChat AI and built and sold *animaltriangle*, a pet blog for $5,000.
 
-#### 📬 Open To
-* Building MVPs
-* Product growth
-* Answering any questions
-
-#### 🔗 Connect
-* [X (Twitter)](https://twitter.com/bakkesh_ks)
+Always happy to chat about building MVPs, product growth or anything else feel free to reach out on [X (Twitter)](https://x.com/bakkesh_ks). 
